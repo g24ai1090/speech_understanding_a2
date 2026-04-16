@@ -1,0 +1,10 @@
+{
+  "base_train_examples": 1257,
+  "base_val_examples": 314,
+  "mixed_train_examples": 240,
+  "mixed_val_examples": 60,
+  "output_train_examples": 1497,
+  "output_val_examples": 374,
+  "segment_seconds": 1.5,
+  "segments_per_mixed_clip": 4
+}

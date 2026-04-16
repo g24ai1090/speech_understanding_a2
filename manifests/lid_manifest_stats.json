@@ -1,0 +1,18 @@
+{
+  "num_examples": 580,
+  "english_frames": 172000,
+  "hindi_frames": 0,
+  "mixed_clips": 0,
+  "focused_examples": 0,
+  "clips_with_hindi_frames": 0,
+  "hindi_frame_ratio": 0.0,
+  "train_examples": 464,
+  "val_examples": 116,
+  "input_audio": "data/original_segment.wav",
+  "transcript_json": "outputs/modi_run/transcript.json",
+  "clip_seconds": 3.0,
+  "hop_seconds": 1.0,
+  "focus_seconds": 2.5,
+  "frame_hz": 100,
+  "warning": "This segment appears overwhelmingly English according to the weak labels. It is unlikely to satisfy the assignment's English-vs-Hindi frame-level LID requirement without additional Hindi or code-switched audio."
+}

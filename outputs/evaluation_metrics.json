@@ -1,0 +1,29 @@
+{
+  "english_wer": 0.0,
+  "hindi_wer": 0.0,
+  "reference_token_counts": {
+    "english": 1118,
+    "hindi": 23
+  },
+  "mcd": 234.38607788085938,
+  "lid_validation": {
+    "class_0_f1": 0.959081590815908,
+    "class_1_f1": 0.1381692573402418,
+    "macro_f1": 0.5486254240780749
+  },
+  "switch_precision_200ms": 0.0,
+  "switch_boundary_counts": {
+    "reference": 119,
+    "predicted": 0
+  },
+  "antispoof_validation": {
+    "accuracy": 1.0,
+    "eer": 0.0
+  },
+  "adversarial": {
+    "audio_path": "manifests/lid_clips/segment_18_clip_02.wav",
+    "epsilon": null,
+    "snr_db": null,
+    "flip_rate": 0.0
+  }
+}

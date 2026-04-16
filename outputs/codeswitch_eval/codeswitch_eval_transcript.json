@@ -1,0 +1,117 @@
+{
+  "text": "english speech segment हिंदी भाषण खंड english speech segment हिंदी भाषण खंड english speech segment हिंदी भाषण खंड english speech segment हिंदी भाषण खंड english speech segment हिंदी भाषण खंड english speech segment हिंदी भाषण खंड english speech segment हिंदी भाषण खंड english speech segment हिंदी भाषण खंड",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 3.0,
+      "text": "english speech segment",
+      "language": "english",
+      "source_audio": "manifests/lid_clips/segment_16_clip_00.wav"
+    },
+    {
+      "start_sec": 3.0,
+      "end_sec": 6.0,
+      "text": "हिंदी भाषण खंड",
+      "language": "hindi",
+      "source_audio": "manifests/kathbath_lid_clips/kathbath_Hindi_00801.wav"
+    },
+    {
+      "start_sec": 6.0,
+      "end_sec": 9.0,
+      "text": "english speech segment",
+      "language": "english",
+      "source_audio": "manifests/lid_clips/segment_16_clip_01.wav"
+    },
+    {
+      "start_sec": 9.0,
+      "end_sec": 12.0,
+      "text": "हिंदी भाषण खंड",
+      "language": "hindi",
+      "source_audio": "manifests/kathbath_lid_clips/kathbath_Hindi_00802.wav"
+    },
+    {
+      "start_sec": 12.0,
+      "end_sec": 15.0,
+      "text": "english speech segment",
+      "language": "english",
+      "source_audio": "manifests/lid_clips/segment_16_clip_02.wav"
+    },
+    {
+      "start_sec": 15.0,
+      "end_sec": 18.0,
+      "text": "हिंदी भाषण खंड",
+      "language": "hindi",
+      "source_audio": "manifests/kathbath_lid_clips/kathbath_Hindi_00803.wav"
+    },
+    {
+      "start_sec": 18.0,
+      "end_sec": 21.0,
+      "text": "english speech segment",
+      "language": "english",
+      "source_audio": "manifests/lid_clips/segment_16_clip_03.wav"
+    },
+    {
+      "start_sec": 21.0,
+      "end_sec": 24.0,
+      "text": "हिंदी भाषण खंड",
+      "language": "hindi",
+      "source_audio": "manifests/kathbath_lid_clips/kathbath_Hindi_00804.wav"
+    },
+    {
+      "start_sec": 24.0,
+      "end_sec": 27.0,
+      "text": "english speech segment",
+      "language": "english",
+      "source_audio": "manifests/lid_clips/segment_16_clip_04.wav"
+    },
+    {
+      "start_sec": 27.0,
+      "end_sec": 30.0,
+      "text": "हिंदी भाषण खंड",
+      "language": "hindi",
+      "source_audio": "manifests/kathbath_lid_clips/kathbath_Hindi_00805.wav"
+    },
+    {
+      "start_sec": 30.0,
+      "end_sec": 33.0,
+      "text": "english speech segment",
+      "language": "english",
+      "source_audio": "manifests/lid_clips/segment_16_clip_05.wav"
+    },
+    {
+      "start_sec": 33.0,
+      "end_sec": 36.0,
+      "text": "हिंदी भाषण खंड",
+      "language": "hindi",
+      "source_audio": "manifests/kathbath_lid_clips/kathbath_Hindi_00806.wav"
+    },
+    {
+      "start_sec": 36.0,
+      "end_sec": 39.0,
+      "text": "english speech segment",
+      "language": "english",
+      "source_audio": "manifests/lid_clips/segment_16_clip_06.wav"
+    },
+    {
+      "start_sec": 39.0,
+      "end_sec": 42.0,
+      "text": "हिंदी भाषण खंड",
+      "language": "hindi",
+      "source_audio": "manifests/kathbath_lid_clips/kathbath_Hindi_00807.wav"
+    },
+    {
+      "start_sec": 42.0,
+      "end_sec": 45.0,
+      "text": "english speech segment",
+      "language": "english",
+      "source_audio": "manifests/lid_clips/segment_16_clip_07.wav"
+    },
+    {
+      "start_sec": 45.0,
+      "end_sec": 48.0,
+      "text": "हिंदी भाषण खंड",
+      "language": "hindi",
+      "source_audio": "manifests/kathbath_lid_clips/kathbath_Hindi_00808.wav"
+    }
+  ]
+}

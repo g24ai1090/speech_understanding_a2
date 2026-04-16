@@ -1,0 +1,17 @@
+{
+  "source_url": "https://www.youtube.com/watch?v=ZPUtA3W-7_I",
+  "source_title": "Narendra Modi: Prime Minister of India - Power, Democracy, War & Peace | Lex Fridman Podcast #460",
+  "approved_window_start": "00:00:00",
+  "approved_window_end": "00:10:05",
+  "selected_start": "00:00:00",
+  "selected_end": "00:00:10",
+  "selected_duration_seconds": 10.0,
+  "output_wav": "outputs/test_extract.wav",
+  "audio_properties": {
+    "channels": 2,
+    "sample_width_bytes": 3,
+    "sample_rate": 48000,
+    "frame_count": 480000,
+    "duration_seconds": 10.0
+  }
+}

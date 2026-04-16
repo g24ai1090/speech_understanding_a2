@@ -1,0 +1,14 @@
+{
+  "dataset_name": "data/Rural_Women_ASR_v2",
+  "config": "default",
+  "split": "Hindi",
+  "requested_hindi_examples": 1000,
+  "imported_hindi_examples": 991,
+  "train_examples": 1257,
+  "val_examples": 314,
+  "hindi_train_added": 793,
+  "hindi_val_added": 198,
+  "merged_existing": true,
+  "output_train": "manifests/lid_train_augmented.jsonl",
+  "output_val": "manifests/lid_val_augmented.jsonl"
+}

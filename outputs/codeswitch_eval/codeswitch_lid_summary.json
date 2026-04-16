@@ -1,0 +1,40 @@
+{
+  "audio": "outputs/codeswitch_eval/codeswitch_eval.wav",
+  "transcript": "outputs/codeswitch_eval/codeswitch_eval_transcript.json",
+  "reference_boundaries": "outputs/codeswitch_eval/reference_boundaries.json",
+  "lid": {
+    "status": "ok",
+    "frame_count": 4801,
+    "language_histogram": {
+      "english": 2434,
+      "hindi": 2367
+    },
+    "switch_boundaries_sec": [
+      3.02,
+      5.95,
+      9.01,
+      11.98,
+      15.02,
+      17.99,
+      21.02,
+      24.0,
+      27.0,
+      29.86,
+      33.0,
+      35.96,
+      39.0,
+      42.0,
+      45.01
+    ]
+  },
+  "metrics": {
+    "switch_precision_200ms": 1.0,
+    "boundary_confusion": {
+      "true_positive": 15,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    "reference_boundary_count": 15,
+    "predicted_boundary_count": 15
+  }
+}

@@ -1,0 +1,10 @@
+{"audio_path": "manifests/spoof_clips/bona_fide_018.wav", "label": 0, "source_audio": "data/student_voice_ref.wav", "source_type": "bona_fide", "start_sec": 45.0, "end_sec": 50.0}
+{"audio_path": "manifests/spoof_clips/bona_fide_019.wav", "label": 0, "source_audio": "data/student_voice_ref.wav", "source_type": "bona_fide", "start_sec": 47.5, "end_sec": 52.5}
+{"audio_path": "manifests/spoof_clips/bona_fide_020.wav", "label": 0, "source_audio": "data/student_voice_ref.wav", "source_type": "bona_fide", "start_sec": 50.0, "end_sec": 55.0}
+{"audio_path": "manifests/spoof_clips/bona_fide_021.wav", "label": 0, "source_audio": "data/student_voice_ref.wav", "source_type": "bona_fide", "start_sec": 52.5, "end_sec": 57.5}
+{"audio_path": "manifests/spoof_clips/bona_fide_022.wav", "label": 0, "source_audio": "data/student_voice_ref.wav", "source_type": "bona_fide", "start_sec": 55.0, "end_sec": 60.0}
+{"audio_path": "manifests/spoof_clips/spoof_018.wav", "label": 1, "source_audio": "data/output_LRL_cloned.wav", "source_type": "spoof", "start_sec": 45.0, "end_sec": 50.0}
+{"audio_path": "manifests/spoof_clips/spoof_019.wav", "label": 1, "source_audio": "data/output_LRL_cloned.wav", "source_type": "spoof", "start_sec": 47.5, "end_sec": 52.5}
+{"audio_path": "manifests/spoof_clips/spoof_020.wav", "label": 1, "source_audio": "data/output_LRL_cloned.wav", "source_type": "spoof", "start_sec": 50.0, "end_sec": 55.0}
+{"audio_path": "manifests/spoof_clips/spoof_021.wav", "label": 1, "source_audio": "data/output_LRL_cloned.wav", "source_type": "spoof", "start_sec": 52.5, "end_sec": 57.5}
+{"audio_path": "manifests/spoof_clips/spoof_022.wav", "label": 1, "source_audio": "data/output_LRL_cloned.wav", "source_type": "spoof", "start_sec": 55.0, "end_sec": 60.0}

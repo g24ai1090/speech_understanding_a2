@@ -1,0 +1,14 @@
+{
+  "num_examples": 46,
+  "train_examples": 36,
+  "val_examples": 10,
+  "bona_fide_examples": 23,
+  "spoof_examples": 239,
+  "balanced_examples": 46,
+  "balance_classes": true,
+  "clip_seconds": 5.0,
+  "hop_seconds": 2.5,
+  "sample_rate": 16000,
+  "bona_fide_audio": "data/student_voice_ref.wav",
+  "spoof_audio": "data/output_LRL_cloned.wav"
+}

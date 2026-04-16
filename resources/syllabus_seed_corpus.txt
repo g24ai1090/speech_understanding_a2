@@ -1,0 +1,10 @@
+speech signal analysis covers sampling quantization spectrograms cepstrum and mel frequency processing
+robust code switching transcription requires language identification constrained decoding and denoising
+frame level language identification predicts english and hindi boundaries at fine temporal resolution
+the syllabus includes acoustic phonetics probability models hidden markov models and neural sequence learning
+prosody transfer aligns pitch and energy contours with dynamic time warping for lecture style preservation
+anti spoofing is evaluated with lfcc features equal error rate and bona fide versus spoof labels
+adversarial robustness measures the epsilon needed to flip prediction while maintaining high snr
+speaker embeddings capture timbre identity and support zero shot voice cloning across languages
+the target maithili translation lexicon keeps technical terms consistent throughout the lecture
+report every ablation with clear metrics including wer mcd switch precision and eer
